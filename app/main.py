@@ -37,6 +37,7 @@ app.add_middleware(
         "https://main.dby11627468e4.amplifyapp.com",
         "http://localhost:5173",
     ],
+    allow_origin_regex=r"https://.*\.amplifyapp\.com",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
