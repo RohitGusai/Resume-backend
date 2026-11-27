@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException, UploadFile, status, Form
 from app.services.parser.factory_parser import ParserFactory
-from app.services.parser.SimilarityService import SimilarityService
-from app.services.parser.spacy_parser import SpaCySkillExtractor
+# from app.services.parser.SimilarityService import SimilarityService
+# from app.services.parser.spacy_parser import SpaCySkillExtractor
 from app.services.parser.resume_segmenter import ResumeSegmenter
 from app.services.parser.checking import analyze_resume_vs_jd
 
