@@ -92,7 +92,7 @@ async def compare(resume: UploadFile, job_description: str = Form(...)):
     print(f"3. Starting analyze_resume_vs_jd: {time.perf_counter() - start:.2f}s")
 
     # Process through Gemini LLM Service
-    result = await analyze_resume_vs_jd(clean_resume, clean_jd)
+    result = analyze_resume_vs_jd(clean_resume, clean_jd)
     print(f"4. Analysis completed: {time.perf_counter() - start:.2f}s")
     return result
 
