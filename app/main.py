@@ -34,12 +34,12 @@ app = FastAPI(lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://main.dby11627468e4.amplifyapp.com",
+        # "https://main.dby11627468e4.amplifyapp.com",
         "http://localhost:5173",
         "https://RohitGusai.github.io",
         "https://rohitgusai.github.io",
     ],
-    allow_origin_regex=r"https://.*\.amplifyapp\.com",
+    # allow_origin_regex=r"https://.*\.amplifyapp\.com",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
